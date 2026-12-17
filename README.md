@@ -41,5 +41,5 @@
 <p align="center">
   <a href="mailto:yourali97@gmail.com"><img src="assets/btn-email.svg" width="180" alt="Email me"></a>
   &nbsp;
-  <a href="https://www.instagram.com/ali042477/"><img src="assets/btn-instagram.svg" width="180" alt="Instagram"></a>
+  <a href="https://www.instagram.com/maxsw_prod/"><img src="assets/btn-instagram.svg" width="180" alt="Instagram @maxsw_prod"></a>
 </p>
